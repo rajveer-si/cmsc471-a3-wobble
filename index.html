@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How Do You Find a Planet You Can't See?</title>
+<meta name="description" content="A short scroll-driven explainer of the Doppler wobble method, built on 256 real velocity measurements of the star 51 Pegasi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<noscript><div class="load-error">This explainer draws its charts with JavaScript. Please turn JavaScript on.</div></noscript>
+
+<div class="progress" aria-hidden="true"><span id="progress-fill"></span></div>
+
+<main>
+<!-- ================= HERO ================= -->
+<section class="hero" id="top">
+  <div class="device">
+    <div class="device-top">
+      <div class="nameplate">
+        <div>
+          <h1>How do you find a planet<br>you can't see?</h1>
+          <div class="sub">THE WOBBLE OF THE STAR 51 PEGASI</div>
+        </div>
+        <p>A planet is too faint to see next to its star. But it leaves a clue in the star's light. Scroll to find the planet yourself.</p>
+        <p class="label hero-meta">For anyone curious about space · about 3 minutes · see how a star's wobble shows a planet</p>
+      </div>
+      <figure class="hero-photo">
+        <div class="hero-photo-img"><img src="img/51peg_sky.jpg" alt="Telescope photo of the night sky. 51 Pegasi is the bright yellow-white star in the center." width="1280" height="1516"><span class="hero-photo-tag">51 Pegasi</span></div>
+        <figcaption>The real star, 50 light-years away. Its planet is in this photo as well, but too faint to see.<span class="credit">Photo: ESO / Digitized Sky Survey 2 (CC BY 4.0)</span></figcaption>
+      </figure>
+    </div>
+    <div class="device-keys">
+      <a class="key orange" href="#ch-clue">Play ▸</a>
+      <span class="hint label">Scroll ↓ · Real data: NASA Exoplanet Archive</span>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 1. THE CLUE ================= -->
+<section class="chapter" id="ch-clue">
+  <div class="chapter-head"><div class="label"><span class="num">1</span>The clue</div></div>
+  <div class="q-block"><div class="card"><p class="question">These 256 measurements hide a planet.<br>Can you see it?</p></div></div>
+  <div class="scrolly">
+    <div class="steps">
+      <div class="step" data-s="0"><div class="card"><p>Each dot is the speed of the star <b>51 Pegasi</b>, toward us or away from us.</p><p>Lick Observatory measured it 256 times, from 1995 to 2001. Most readings are on the left: right after the planet was announced in October 1995, astronomers measured the star almost every night.</p></div></div>
+      <div class="step" data-s="1"><div class="card"><p><b class="c-pink">Above the line</b>, the star moves <b class="c-pink">away</b> from us.</p></div></div>
+      <div class="step" data-s="2"><div class="card"><p><b class="c-blue">Below the line</b>, the star moves <b class="c-blue">toward</b> us.</p><p>Either way, the readings reach about <b>70 m/s</b>.</p></div></div>
+      <div class="step" data-s="3"><div class="card"><p>Now the chart zooms in to the first month. The dotted line joins each night's readings: the speed rises and falls, again and again.</p><p class="try">▸ Point at a dot to see its date</p></div></div>
+      <div class="step" data-s="3"><div class="card"><p>A star does not swing back and forth on its own.</p><p>Something nearby must be pulling on it: <b>another body, too faint for us to see</b>.</p></div></div>
+    </div>
+    <div class="stage-wrap"><div id="st-clue"></div></div>
+  </div>
+</section>
+
+<!-- ================= 2. THE TUG ================= -->
+<section class="chapter" id="ch-tug">
+  <div class="chapter-head"><div class="label"><span class="num">2</span>The tug</div></div>
+  <div class="q-block"><div class="card"><p class="question">What can pull on a star?</p></div></div>
+  <div class="scrolly right">
+    <div class="steps">
+      <div class="step" data-s="0"><div class="card"><p><b>A planet.</b> The star pulls the planet, and the planet pulls the star.</p><p>Both circle a shared balance point. The star's circle is very small. This small back-and-forth motion of the star is called its <b>wobble</b>.</p></div></div>
+      <div class="step" data-s="1"><div class="card"><p>How do we see that motion from Earth? With the <b>Doppler effect</b>.</p></div></div>
+      <div class="step" data-s="2"><div class="card"><p>Think of an ambulance siren. It sends out sound waves. The <b>wavelength</b> is the distance from one wave crest to the next.</p></div></div>
+      <div class="step" data-s="3"><div class="card"><p>As the ambulance drives toward you, the wavelength gets <b>shorter</b>: the siren sounds higher. As it drives away, the wavelength gets <b>longer</b>: it sounds lower.</p></div></div>
+      <div class="step" data-s="4"><div class="card"><p>Light works the same way. A star sends out light waves.</p><p>In light, the wavelength sets the color: short is blue, long is red. When the star moves toward us, its wavelengths get shorter: a <b class="c-blue">blueshift</b>. When it moves away, they get longer: a <b class="c-pink">redshift</b>.</p></div></div>
+      <div class="step" data-s="5"><div class="card"><p>The chart follows one exact color in the star's light, with a wavelength of <b>589.29 nm</b>, as the planet goes around.</p><p>When the star moves toward us, the wavelength drops below the dashed line: a <b class="c-blue">blueshift</b>. When it moves away, it rises above: a <b class="c-pink">redshift</b>.</p></div></div>
+      <div class="step" data-s="6"><div class="card"><p>The shift is tiny: about <b>0.0001 nm</b>, or 2 parts in 10 million.</p><p>Telescopes measure this shift every night and turn it into the star's speed. That gives the readings in the first chart.</p></div></div>
+    </div>
+    <div class="stage-wrap"><div id="st-tug"></div></div>
+  </div>
+</section>
+
+<!-- ================= 3. THE PERIOD ================= -->
+<section class="chapter" id="ch-fold">
+  <div class="chapter-head"><div class="label"><span class="num">3</span>The planet's year</div></div>
+  <div class="q-block"><div class="card"><p class="question">How long does the planet take to go around its star once?</p></div></div>
+  <div class="scrolly">
+    <div class="steps">
+      <div class="step" data-s="0"><div class="card"><p>The star's speed goes up and down as the planet goes around it.</p><p>So <b>one up-and-down of the readings = one trip of the planet</b>. We need to time one up-and-down.</p></div></div>
+      <div class="step" data-s="1"><div class="card"><p>The orange line is a smooth wave. Here it repeats every <b>3 days</b>. It does not follow the readings.</p><p>The <b>match</b> number below the chart shows how closely the wave follows the readings.</p><p class="try big">▸ Drag the slider under the chart until the orange wave runs through the readings</p></div></div>
+      <div class="step" data-s="2"><div class="card"><p>At <b class="o"><span data-fit="P2">4.23</span> days</b>, the wave runs through the readings. Each wave top is <span data-fit="P2">4.23</span> days after the last.</p><p>So the planet goes around its star once every 4.23 days. That is its year.</p></div></div>
+      <div class="step" data-s="3"><div class="card"><p>Does the wave still fit years later? After 1996, the star was measured only a few times a year (strip at top).</p><p>September <b>2001</b> has only 18 readings, but they land on the same wave as <b>1995</b>.</p></div></div>
+    </div>
+    <div class="stage-wrap"><div id="st-fold"></div></div>
+  </div>
+</section>
+
+<!-- ================= 4. THE PLANET ================= -->
+<section class="chapter" id="ch-planets">
+  <div class="chapter-head"><div class="label"><span class="num">4</span>The planet</div></div>
+  <div class="q-block"><div class="card"><p class="question">What kind of planet is it?</p></div></div>
+  <div class="scrolly right">
+    <div class="steps">
+      <div class="step" data-s="0"><div class="card"><p>A 4.23-day year means a very small orbit: <b><span data-fit="a">0.052</span> AU</b> (1 AU is the distance from Earth to the Sun).</p><p>That is about <b><span data-fit="xMercury">7</span> times closer</b> to its star than Mercury is to the Sun.</p></div></div>
+      <div class="step" data-s="0"><div class="card"><p>A large wobble means a heavy planet: at least <b><span data-fit="m">0.47</span> times the mass of Jupiter</b>.</p><p>A giant planet, very close to its star: a <b>hot Jupiter</b>.</p></div></div>
+      <div class="step" data-s="1"><div class="card"><p>Since 1995, the same method has found over 1,200 planets. Here are the <b><span data-cat="n">1,187</span></b> with a measured wobble. Each dot is one. Its color is the year it was found.</p><p>The bars count the planets found each year.</p><p class="try big">▸ Drag the year slider or click a bar · point at a dot for its name</p></div></div>
+      <div class="step" data-s="2"><div class="card"><p>Many early, purple dots sit in the box: <b>hot Jupiters</b>, with short years and big wobbles.</p><p>They were the easiest to find. Later, yellow dots reach smaller wobbles.</p></div></div>
+      <div class="step" data-s="3"><div class="card"><p>Jupiter moves the Sun by only <b><span data-cat="kJ">12</span> m/s</b>. Earth moves it by <b><span data-cat="kE">9</span> cm/s</b>.</p><p>Small planets make small wobbles. That is why the first planets found were big and close to their stars.</p></div></div>
+    </div>
+    <div class="stage-wrap"><div id="st-planets"></div></div>
+  </div>
+</section>
+
+<!-- ================= OUTRO ================= -->
+
+<section class="outro">
+  <div class="label">In short</div>
+  <h2>The wobble method, in three steps</h2>
+  <p class="lede">A planet pulls its star in a small circle. We cannot see the planet, but we can measure the star.</p>
+  <div class="recap">
+    <a href="#ch-tug"><span class="k">1</span><p><b>Measure the star's speed.</b> Each night, measure how much the wavelength of its light shifts to blue or red. The shift gives the star's speed toward or away from us.</p></a>
+    <a href="#ch-fold"><span class="k">2</span><p><b>Find the repeat time.</b> Fit a wave to the speeds. For 51 Pegasi, the wave repeats every 4.23 days: that is the planet's year.</p></a>
+    <a href="#ch-planets"><span class="k">3</span><p><b>Work out the planet.</b> The repeat time and the size of the wobble (56 m/s) give its orbit and mass: 0.052 AU from its star, at least half the mass of Jupiter.</p></a>
+  </div>
+  <p class="note">In 1995, Michel Mayor and Didier Queloz found 51 Pegasi b this way, with a different telescope in France. It was the first planet found around a Sun-like star. They won the 2019 Nobel Prize in Physics. The measurements on this page come from a later study at Lick Observatory that confirmed the planet.</p>
+</section>
+</main>
+
+<footer class="credits" id="sources">
+  <div class="inner">
+    <div class="label">Sources and credits</div>
+    <h3>Data and images</h3>
+    <ul>
+      <li><b>51 Pegasi velocities</b> (chapters 1 and 3): 256 measurements, Lick Observatory, 1995–2001. Butler RP, et al. Catalog of Nearby Exoplanets. <i>ApJ</i> 646:505–522 (2006). File <a href="https://exoplanetarchive.ipac.caltech.edu/data/ExoData/0113/0113357/data/UID_0113357_RVC_001.tbl">UID_0113357_RVC_001.tbl</a>.</li>
+      <li><b>Planet catalog</b> (chapter 4): the Planetary Systems Composite Parameters table, <a href="https://exoplanetarchive.ipac.caltech.edu">exoplanetarchive.ipac.caltech.edu</a>. This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with NASA.</li>
+    </ul>
+    <h3>What we did to the data</h3>
+    <ul>
+      <li><code>scripts/prepare_data.py</code> turns the two downloads into JSON. It fits a sine wave to the velocities and finds the best period from 2 to 10 days. The result is 4.2307 days and 55.8 m/s, which agrees with the archive.</li>
+      <li>The minimum mass and orbit size use Kepler's third law, a circular orbit and a star of 1.07 Sun masses. The mass is a minimum because the wobble shows only the motion along our line of sight.</li>
+      <li>Chapter 4 shows only the planets found by the wobble (radial velocity) method that have a measured wobble size. The Jupiter and Earth points are calculated, not measured.</li>
+      <li>Chapter 2: the orbit is a diagram, not to scale. The wavelength chart follows sodium's line in the star's light, at its real wavelength (589.29 nm) from the <a href="https://physics.nist.gov/PhysRefData/ASD/lines_form.html">NIST Atomic Spectra Database</a>. 51 Pegasi is a Sun-like star, so its light has the same line. We shift it with the Doppler formula, at its real size.</li>
+      <li>Title photo of 51 Pegasi: <a href="https://eso.org/public/images/eso1517c">ESO / Digitized Sky Survey 2</a>, CC BY 4.0 (screen-size version, unchanged).</li>
+    </ul>
+    <h3>Inspiration</h3>
+    <ul>
+      <li>Fitting a wave at many trial periods is how astronomers find periods in data. The <a href="https://exoplanetarchive.ipac.caltech.edu/cgi-bin/Pgram/nph-pgram">NASA Exoplanet Archive periodogram tool</a> does the same search.</li>
+      <li>The visual style is inspired by pocket hardware samplers. No product names, logos or artwork are used.</li>
+      <li>Built with <a href="https://d3js.org">D3.js</a>.</li>
+    </ul>
+    <h3>Team</h3>
+    <p>CMSC471 Fall 2026 · Group 21 · Yashas Bhat and Rajveer Singh</p>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
